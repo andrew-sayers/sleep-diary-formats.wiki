@@ -1,5 +1,9 @@
 This page is a loose collection of formats that are known but not documented.  Links are included where possible.
 
+# Sleep Diary Software
+
+Most formats are tied to a specific piece of software
+
 * SleepBot
   * [Wikipedia page](https://en.wikipedia.org/wiki/SleepBot)
   * [Android APIs](https://sleepbot-dev.squarespace.com/sleepbot-android-api)
@@ -11,5 +15,21 @@ This page is a loose collection of formats that are known but not documented.  L
   * [download link](https://play.google.com/store/apps/details?id=com.primenap)
 * Motiv Ring
   * [community documentation](https://medium.com/@deadroxy/how-to-access-raw-data-from-a-motiv-ring-25a5e4ffca94)
+
+# Informal software solutions
+
+## Spreadsheet graphs
+
+Many people track their sleep in Excel.  They will usually create 24 columns (one per hour) and style cells based on whether they were awake or asleep during that hour.  Different people use slightly different approaches.  For example, some people will add short comments in a cell to indicate e.g. disturbed sleep.
+
+## Spreadsheet tables
+
+Some people track their sleep by creating a table with columns called something like `Sleep` and `Wake` or `SleepStart` and `SleepEnd`.  Dates can be displayed in a number of formats, but tables created in Excel are usually stored in Excel's "date" format.
+
+# Non-electronic solutions
+
+Many people track their sleep on paper, usually in a graph or table that resembles the spreadsheet formats above.
+
+# Contributing
 
 Please edit this page and add more formats or documentation!
