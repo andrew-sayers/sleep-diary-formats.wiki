@@ -4,17 +4,25 @@ This page is a loose collection of formats that are known but not documented.  L
 
 Most formats are tied to a specific piece of software
 
+* FitBit
+  * [community documentation](https://community.fitbit.com/t5/Fitbit-com-Dashboard/Working-with-JSON-data-export-files/td-p/3098623?nobounce)
+* Motiv Ring
+  * [community documentation](https://medium.com/@deadroxy/how-to-access-raw-data-from-a-motiv-ring-25a5e4ffca94)
+* PrimeNap
+  * [download link](https://play.google.com/store/apps/details?id=com.primenap)
+* Rise Sleep & Energy Tracker
+  * [download link](https://apps.apple.com/us/app/rise-sleep-energy-tracker/id1453884781)
+* Samsung Health
+  * [community documentation](https://towardsdatascience.com/extract-health-data-from-your-samsung-96b8a2e31978?gi=a490269ba4c)
 * SleepBot
   * [Wikipedia page](https://en.wikipedia.org/wiki/SleepBot)
   * [Android APIs](https://sleepbot-dev.squarespace.com/sleepbot-android-api)
-* FitBit
-  * [community documentation](https://community.fitbit.com/t5/Fitbit-com-Dashboard/Working-with-JSON-data-export-files/td-p/3098623?nobounce)
-* Samsung Health
-  * [community documentation](https://towardsdatascience.com/extract-health-data-from-your-samsung-96b8a2e31978?gi=a490269ba4c)
-* PrimeNap
-  * [download link](https://play.google.com/store/apps/details?id=com.primenap)
-* Motiv Ring
-  * [community documentation](https://medium.com/@deadroxy/how-to-access-raw-data-from-a-motiv-ring-25a5e4ffca94)
+* SleepChart
+  * [version 1](http://www.super-memory.com/articles/sleepchart.htm) (download link at the end of the page)
+  * data is stored in a binary format, with no obvious way to export it
+* Sleep Cycle
+  * [Website](https://www.sleepcycle.com/)
+  * [discussion of the CSV export format](https://forum.quantifiedself.com/t/sleep-cycle/707)
 
 # Informal software solutions
 
