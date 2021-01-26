@@ -26,6 +26,10 @@ Many people track their sleep in Excel.  They will usually create 24 columns (on
 
 Some people track their sleep by creating a table with columns called something like `Sleep` and `Wake` or `SleepStart` and `SleepEnd`.  Dates can be displayed in a number of formats, but tables created in Excel are usually stored in Excel's "date" format.
 
+## Calendars
+
+Some people track their sleep with time-management software, such as [Google Calendar](https://www.google.com/calendar/).  These tools can usually export to [iCalendar format](https://tools.ietf.org/html/rfc5545), although there's no standard way to separate sleep-related events from other event types.
+
 # Non-electronic solutions
 
 Many people track their sleep on paper, usually in a graph or table that resembles the spreadsheet formats above.
