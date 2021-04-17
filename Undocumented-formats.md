@@ -17,22 +17,11 @@ Most formats are tied to a specific piece of software
 * SleepBot
   * [Wikipedia page](https://en.wikipedia.org/wiki/SleepBot)
   * [Android APIs](https://sleepbot-dev.squarespace.com/sleepbot-android-api)
-* SleepChart
-  * [version 1](http://www.super-memory.com/articles/sleepchart.htm) (download link at the end of the page)
-  * data is stored in a binary format, with no obvious way to export it
 * Sleep Cycle
   * [Website](https://www.sleepcycle.com/)
   * [discussion of the CSV export format](https://forum.quantifiedself.com/t/sleep-cycle/707)
 
 # Informal software solutions
-
-## Spreadsheet graphs
-
-Many people track their sleep in Excel.  They will usually create 24 columns (one per hour) and style cells based on whether they were awake or asleep during that hour.  Different people use slightly different approaches.  For example, some people will add short comments in a cell to indicate e.g. disturbed sleep.
-
-## Spreadsheet tables
-
-Some people track their sleep by creating a table with columns called something like `Sleep` and `Wake` or `SleepStart` and `SleepEnd`.  Dates can be displayed in a number of formats, but tables created in Excel are usually stored in Excel's "date" format.
 
 ## Calendars
 
